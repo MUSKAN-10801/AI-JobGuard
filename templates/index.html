@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI JobGuard | Job Scam Detector</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">🛡️</span>
+            <span>AI JobGuard</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#analyzer">Analyze Job</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            AI Protection Active
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                AI-POWERED JOB SAFETY
+            </div>
+
+            <h1>
+                Don't Let Fake Jobs<br>
+                <span>Steal Your Future.</span>
+            </h1>
+
+            <p>
+                Detect fraudulent job postings using Artificial Intelligence,
+                Machine Learning and NLP. Verify opportunities before
+                trusting recruiters with your money or personal information.
+            </p>
+
+            <a href="#analyzer" class="hero-button">
+                Analyze a Job →
+            </a>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="shield">🛡️</div>
+            <div class="visual-text">
+                <h3>Your Career. Your Safety.</h3>
+                <p>Verify before you apply.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Analyzer Section -->
+    <section class="analyzer-section" id="analyzer">
+
+        <div class="section-heading">
+            <div class="tag">SMART JOB ANALYZER</div>
+
+            <h2>Analyze a Job Posting</h2>
+
+            <p>
+                Paste a job description below to identify potential
+                recruitment scams and suspicious indicators.
+            </p>
+        </div>
+
+
+        <div class="analyzer-card">
+
+            <label for="jobDescription">
+                Job Description
+            </label>
+
+            <textarea
+                id="jobDescription"
+                placeholder="Paste the complete job description here...
+
+Example:
+We are urgently hiring freshers.
+Earn thousands daily.
+Pay a registration fee to secure your position..."
+            ></textarea>
+
+            <div class="input-footer">
+
+                <span id="charCount">0 characters</span>
+
+                <button id="analyzeBtn" onclick="analyzeJob()">
+                    🔍 Analyze Job
+                </button>
+
+            </div>
+
+            <p id="errorMessage" class="error-message"></p>
+
+        </div>
+
+
+        <!-- Results Section -->
+        <div id="results" class="results-section hidden">
+
+            <div class="results-heading">
+                <h2>Analysis Results</h2>
+                <p>Here is what our system discovered.</p>
+            </div>
+
+
+            <!-- Prediction -->
+            <div class="result-card prediction-card">
+
+                <div>
+                    <p class="result-label">JOB PREDICTION</p>
+                    <h2 id="prediction">--</h2>
+                    <p id="modelStatus" class="model-status"></p>
+                </div>
+
+                <div class="result-icon">🔍</div>
+
+            </div>
+
+
+            <!-- Risk Score -->
+            <div class="result-card">
+
+                <p class="result-label">RISK ASSESSMENT</p>
+
+                <div class="risk-details">
+
+                    <div>
+                        <h1 id="riskScore">0/100</h1>
+                        <span id="riskLevel">Low Risk</span>
+                    </div>
+
+                    <div class="risk-meter">
+                        <div id="riskBar"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Warning Indicators -->
+            <div class="result-card">
+
+                <h3>⚠️ Detected Warning Signs</h3>
+
+                <div id="indicators">
+                    No warning signs detected.
+                </div>
+
+            </div>
+
+
+            <!-- Explainability Section -->
+            <div class="result-card">
+
+                <h3>🔍 Why Was This Job Flagged?</h3>
+
+                <p id="explanationSummary">
+                    Explanation will appear here after analysis.
+                </p>
+
+                <div id="explanations"></div>
+
+            </div>
+
+
+            <!-- Recommendations -->
+            <div class="result-card recommendations-card">
+
+                <h3>🛡️ Safety Recommendations</h3>
+
+                <ul id="recommendations"></ul>
+
+            </div>
+
+
+            <!-- Risk Disclaimer -->
+            <div class="disclaimer">
+
+                <strong>Important:</strong> AI JobGuard provides risk indicators
+                based on detected patterns. A high score does not prove fraud,
+                and a low score does not guarantee that a job is genuine.
+                Always verify employers independently.
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="section-heading">
+
+            <div class="tag">ABOUT THE PROJECT</div>
+
+            <h2>Smarter Job Safety with AI</h2>
+
+            <p>
+                AI JobGuard combines Natural Language Processing,
+                Machine Learning and explainable risk analysis to
+                help students and job seekers identify potentially
+                fraudulent recruitment opportunities.
+            </p>
+
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <span>🤖</span>
+                <h3>AI Detection</h3>
+                <p>Analyze job descriptions for suspicious patterns.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>📊</span>
+                <h3>Risk Scoring</h3>
+                <p>Understand potential recruitment risks through a score.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🛡️</span>
+                <h3>Safety Guidance</h3>
+                <p>Get recommendations before sharing money or information.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>🛡️ AI JobGuard</h3>
+
+        <p>
+            Protecting job seekers through intelligent technology.
+        </p>
+
+        <p class="footer-small">
+            © 2026 AI JobGuard | AI-Powered Recruitment Scam Detection
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,675 @@
+
+/* ==============================
+   GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f8fc;
+    color: #17233d;
+}
+
+
+/* ==============================
+   NAVBAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101c36;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d5deee;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38d9c0;
+}
+
+.status {
+    font-size: 13px;
+    color: #c5d2e5;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background: #38d9a9;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+
+/* ==============================
+   HERO SECTION
+================================= */
+
+.hero {
+    background: linear-gradient(120deg, #101c36, #173b61);
+    color: white;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 450px;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(56, 217, 192, 0.13);
+    color: #25cdb4;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #38d9c0;
+}
+
+.hero p {
+    color: #c6d5e9;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #26cdb4;
+    color: #102039;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #54e4cf;
+    transform: translateY(-3px);
+}
+
+.hero-visual {
+    text-align: center;
+    min-width: 240px;
+}
+
+.shield {
+    font-size: 120px;
+    filter: drop-shadow(0 0 25px rgba(56, 217, 192, 0.4));
+}
+
+.visual-text h3 {
+    margin: 15px 0 8px;
+}
+
+.visual-text p {
+    color: #a9bdd7;
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+================================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #152442;
+}
+
+.section-heading p {
+    color: #68768d;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   ANALYZER SECTION
+================================= */
+
+.analyzer-section {
+    padding: 80px 10%;
+}
+
+.analyzer-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(16, 28, 54, 0.07);
+    max-width: 950px;
+    margin: auto;
+}
+
+.analyzer-card label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.analyzer-card textarea {
+    width: 100%;
+    height: 220px;
+    resize: vertical;
+    border: 1px solid #dce4ef;
+    border-radius: 10px;
+    padding: 18px;
+    font-size: 15px;
+    line-height: 1.7;
+    outline: none;
+    color: #25344d;
+    transition: 0.3s;
+}
+
+.analyzer-card textarea:focus {
+    border-color: #20bfa9;
+    box-shadow: 0 0 0 3px rgba(32, 191, 169, 0.1);
+}
+
+.input-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+#charCount {
+    font-size: 13px;
+    color: #8390a5;
+}
+
+#analyzeBtn {
+    background: #142b4d;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#analyzeBtn:hover {
+    background: #20bfa9;
+    color: #102039;
+}
+
+#analyzeBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* ==============================
+   RESULTS SECTION
+================================= */
+
+.results-section {
+    max-width: 950px;
+    margin: 50px auto 0;
+    animation: fadeIn 0.6s ease;
+}
+
+.results-heading {
+    margin-bottom: 25px;
+}
+
+.results-heading h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+    color: #142b4d;
+}
+
+.results-heading p {
+    color: #758197;
+}
+
+.result-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(16, 28, 54, 0.05);
+    border: 1px solid #edf0f5;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.result-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(16, 28, 54, 0.08);
+}
+
+.result-card h3 {
+    color: #142b4d;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.prediction-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-left: 5px solid #f59e0b;
+}
+
+.prediction-card h2 {
+    font-size: 29px;
+    margin: 10px 0;
+    color: #d97706;
+}
+
+.result-label {
+    color: #8390a5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.result-icon {
+    font-size: 48px;
+}
+
+.model-status {
+    color: #758197;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* ==============================
+   RISK ASSESSMENT
+================================= */
+
+.risk-details {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+#riskScore {
+    font-size: 40px;
+    color: #142b4d;
+}
+
+#riskLevel {
+    display: inline-block;
+    margin-top: 7px;
+    font-weight: 700;
+    color: #168c78;
+}
+
+.risk-meter {
+    height: 14px;
+    flex: 1;
+    background: #e9edf3;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#riskBar {
+    height: 100%;
+    width: 0%;
+    background: #20bfa9;
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+
+/* ==============================
+   WARNING INDICATORS
+================================= */
+
+#indicators {
+    margin-top: 20px;
+}
+
+.indicator-item {
+    background: #fff7ed;
+    border-left: 4px solid #f59e0b;
+    padding: 19px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.indicator-item:hover {
+    background: #ffefd9;
+    transform: translateX(4px);
+}
+
+.indicator-item h4 {
+    color: #a65d08;
+    margin-bottom: 9px;
+    text-transform: capitalize;
+    font-size: 16px;
+}
+
+.indicator-item p {
+    color: #755d3e;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.indicator-item small {
+    color: #98713e;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   EXPLAINABILITY SECTION
+================================= */
+
+#explanationSummary {
+    background: #eef5ff;
+    border-left: 4px solid #3478c7;
+    padding: 18px;
+    border-radius: 8px;
+    color: #304e73;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+#explanations {
+    margin-top: 15px;
+}
+
+#explanations .indicator-item {
+    background: #f1f8ff;
+    border-left: 4px solid #3478c7;
+}
+
+#explanations .indicator-item:hover {
+    background: #e6f2ff;
+}
+
+#explanations .indicator-item h4 {
+    color: #205c9b;
+}
+
+#explanations .indicator-item p {
+    color: #48617e;
+}
+
+#explanations .indicator-item small {
+    display: inline-block;
+    background: #dcecff;
+    color: #205c9b;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   RECOMMENDATIONS
+================================= */
+
+.recommendations-card {
+    border-left: 5px solid #16a085;
+}
+
+.recommendations-card ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.recommendations-card li {
+    padding: 14px 0;
+    border-bottom: 1px solid #edf0f5;
+    color: #526078;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.recommendations-card li:last-child {
+    border-bottom: none;
+}
+
+.recommendations-card li::before {
+    content: "✓";
+    color: #16a085;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+
+/* ==============================
+   ABOUT SECTION
+================================= */
+
+.about-section {
+    padding: 80px 10%;
+    background: #edf3f9;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.feature-card {
+    background: white;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(16, 28, 54, 0.08);
+}
+
+.feature-card span {
+    font-size: 40px;
+}
+
+.feature-card h3 {
+    margin: 18px 0 12px;
+}
+
+.feature-card p {
+    color: #758197;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    background: #101c36;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    color: #b4c3d8;
+    margin-top: 12px;
+}
+
+.footer-small {
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   DISCLAIMER
+================================= */
+
+.disclaimer {
+    background: #fff8e8;
+    border: 1px solid #f4dfad;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 20px;
+    color: #765b23;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   ANIMATIONS
+================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==============================
+   UTILITIES
+================================= */
+
+.hidden {
+    display: none;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        order: 3;
+        width: 100%;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .analyzer-section,
+    .about-section {
+        padding: 60px 6%;
+    }
+
+    .analyzer-card {
+        padding: 22px;
+    }
+
+    .result-card {
+        padding: 22px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .risk-details {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .input-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #analyzeBtn {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
