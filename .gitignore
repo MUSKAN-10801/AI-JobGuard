@@ -11,3 +11,7 @@ __pycache__/
 
 # IDE files
 .vscode/
+
+.venv/
+__pycache__/
+*.pyc
